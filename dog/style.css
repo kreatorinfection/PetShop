@@ -1,0 +1,161 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=Nunito:wght@400;500;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background: #151414;
+    color: #eeeeee;
+    font-family: 'Nunito', sans-serif;
+}
+
+.container {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #1d1b1a;
+    border: 1px solid #39312b;
+    border-radius: 18px;
+}
+
+.cabecalho {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.imagem-animais {
+    display: block;
+    width: 280px;
+    max-width: 100%;
+    margin: 0 auto 10px;
+}
+
+h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 55px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 10px 0;
+    color: #e4952d;
+}
+
+.cabecalho p {
+    color: #b9b5b2;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    color: #eea442;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    background: #151414;
+    border: 1px solid #514842;
+    border-radius: 8px;
+    color: white;
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+input::placeholder {
+    color: #89817a;
+    font-weight: 500;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #e89c38;
+}
+
+.foto {
+    margin-top: 22px;
+}
+
+.upload {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #514842;
+    border-radius: 8px;
+    background: #151414;
+    color: #eeeeee;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.upload img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.upload:hover {
+    border-color: #e9a64e;
+}
+
+.arquivo {
+    display: none;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: #f3a527;
+    border: none;
+    border-radius: 10px;
+    color: #17120c;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f4aa49;
+}
+
+
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .campos {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+}

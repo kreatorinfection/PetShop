@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="cabecalho">
+            <img src="C:\Users\DEV\Desktop\dog\img\animal.png" alt="Cachorro e gato" class="imagem-animais">
+
+            <h1>Registro de animais</h1>
+            <p>Cadastre seu pet aqui</p>
+        </header>
+
+        <form id="formAnimal">
+
+            <div class="campos">
+                <div class="campo">
+                    <label for="nome">Nome do animal</label>
+                    <input type="text" id="nome" placeholder="digite o nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="tipo">Tipo</label>
+                    <input type="text" id="tipo" placeholder="cachorro, gato" required>
+                </div>
+
+                <div class="campo">
+                    <label for="raca">Raça</label>
+                    <input type="text" id="raca" placeholder="digite a raça">
+                </div>
+
+                <div class="campo">
+                    <label for="idade">Idade</label>
+                    <input type="number" id="idade" placeholder="digite a idade" min="0" required>
+                </div>
+
+                <div class="campo">
+                    <label for="sexo">Sexo</label>
+                    <select id="sexo" required>
+                        <option value="">selecione</option>
+                        <option value="Macho">macho</option>
+                        <option value="Fêmea">femea</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="tutorNome">Nome do tutor</label>
+                    <input type="text" id="tutorNome" placeholder="coloque o nome do tutor">
+                </div>
+            </div>
+
+            <div class="campo foto">
+                <label for="foto">Foto do animal</label>
+
+                <label for="foto" class="upload">
+                    <img src="C:\Users\DEV\Desktop\dog\img\camera.png" alt="Câmera">
+                    <span>escolher arquivo</span>
+                </label>
+
+                <input type="file" id="foto" accept="image/*" class="arquivo">
+            </div>
+
+            <button type="submit">Cadastrar animal</button>
+
+        </form>
+
+        
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
